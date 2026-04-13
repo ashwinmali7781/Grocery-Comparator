@@ -1,0 +1,16 @@
+{
+  "name": "grocery-comparator",
+  "version": "1.0.0",
+  "description": "Smart Grocery Price Comparator — React + Express",
+  "scripts": {
+    "install:all": "npm install && npm run install:server && npm run install:client",
+    "install:server": "cd server && npm install",
+    "install:client": "cd client && npm install",
+    "server": "node server/index.js",
+    "client": "cd client && npm start",
+    "dev": "concurrently --names SERVER,CLIENT --prefix-colors green,blue \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
